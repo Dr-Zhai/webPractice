@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>制作新闻列表</title>
+		<base href="https://baike.baidu.com/item/" target="_blank">
+		<style type="text/css">
+			/*全局控制*/
+			body {
+				font-size: 12px;
+				font-family: "宋体";
+				color: #222;
+			}
+
+			/*重置浏览器的默认样式*/
+			body,
+			h2,
+			ul,
+			li {
+				padding: 0;
+				margin: 0;
+				/* list-style: none; */
+			}
+
+			/*控制最外层的大盒子*/
+			.all {
+				width: 300px;
+				height: 200px;
+				margin: 20px auto;
+			}
+
+			/*制作标题部分*/
+			.head {
+				font-size: 12px;
+				color: #fff;
+				height: 30px;
+				line-height: 30px;
+				border-bottom: 5px solid #cc5200;
+				/*单独定义下边框进行覆盖*/
+				/*background: #f60 no-repeat 11px 7px;*/
+				padding-left: 34px;
+			}
+
+			/*整体控制列表内容*/
+			.content {
+				padding: 25px 0 0 15px;
+				background-color: #fff5ee;
+			}
+
+			.content li {
+				height: 26px;
+				padding-left: 22px;
+			}
+
+			/*控制链接文本*/
+			.content li a:hover {
+				color: #f60;
+			}
+
+			.content li a:active {
+				color: #666;
+				text-decoration: underline;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="all">
+			<h2 class="head">新闻</h2>
+			<ul class="content">
+				<li><a href="科技经济一体化/50948201">经济与科技</a></li>
+				<li><a href="法制社会/8664844">社会与法治</a></li>
+				<li><a href="#">文旅与体育</a></li>
+				<li><a href="#">健康与生活</a></li>
+				<li><a href="#">教育与科普</a></li>
+			</ul>
+		</div>
+	</body>
+</html>

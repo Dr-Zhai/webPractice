@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>用户注册</title>
+		<style type="text/css">
+			body,
+			h2,
+			form,
+			table {
+				/* 重置浏览器的默认样式 */
+				padding: 0;
+				margin: 0;
+				border: 0;
+			}
+
+			#box {
+				width: 270px;
+				height: 340px;
+				border: 2px solid black;
+				padding: 10px;
+				margin: 100px auto 0;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="box">
+			<form action="#" method="post">
+				<h2 class="header">用户注册</h2>
+				<table class="content">
+					<tr>
+						<td><label for="username">用户名: </label></td>
+						<td><input type="text" value="" id="username" required /></td>
+					</tr>
+					<tr>
+						<td><label for="password">密码: </label></td>
+						<td><input type="password" id="password" required /></td>
+					</tr>
+					<tr>
+						<td colspan="2">
+							<fieldset>
+								<legend>性别</legend>
+								<input type="radio" id="male" name="sex" value="male" checked />
+								<label for="male">男</label>
+								<input type="radio" id="female" name="sex" value="female" checked />
+								<label for="female">女</label>
+							</fieldset>
+						</td>
+					</tr>
+					<tr>
+						<td><label for="age">年龄: </label></td>
+						<td><input type="number" id="age" name="age" /></td>
+					</tr>
+					<tr>
+						<td><label for="occupation">职业领域: </label></td>
+						<td>
+							<select id="occupation" name="occupation">
+								<option value="government">国家机关</option>
+							</select>
+						</td>
+					</tr>
+					<tr>
+						<td colspan="2">
+							<fieldset>
+								<legend>兴趣爱好</legend>
+								<input type="checkbox" id="sports" name="hobbies" value="sports" />
+								<label for="sports">体育</label>
+								<input type="checkbox" id="arts" name="hobbies" value="arts" />
+								<label for="arts">文艺</label>
+								<input type="checkbox" id="travel" name="hobbies" value="travel" />
+								<label for="travel">旅游</label>
+								<input type="checkbox" id="food" name="hobbies" value="food" />
+								<label for="food">美食</label>
+							</fieldset>
+						</td>
+					</tr>
+					<tr>
+						<td>&nbsp;</td>
+					</tr>
+					<tr>
+						<td><input type="submit" value="注册" /></td>
+					</tr>
+				</table>
+			</form>
+		</div>
+	</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>绝对定位的应用</title>
+		<style type="text/css">
+			body,
+			h2,
+			ul,
+			li {
+				margin: 0;
+				padding: 0;
+				list-style: none;
+			}
+
+			#news a:hover {
+				color: #c00;
+				text-decoration: underline;
+			}
+
+			#news {
+				width: 460px;
+				height: 211px;
+				margin: 0 auto;
+				border: 1px solid #036;
+			}
+
+			#news h2 {
+				width: 445px;
+				height: 30px;
+				line-height: 30px;
+				color: #fff;
+				font-size: 16px;
+				background-color: #cc9;
+				padding-left: 15px;
+				position: relative;
+			}
+
+			#news h2 span {
+				position: absolute;
+				right: 0;
+				top: 0;
+			}
+
+			#news h2 span a {
+				color: #fff;
+				font-size: 12px;
+				text-decoration: none;
+			}
+
+			#news ul {
+				padding: 5px;
+				width: 450px;
+				height: 171px;
+			}
+
+			#news ul li {
+				padding-left: 20px;
+				width: 440px;
+				height: 28px;
+				line-height: 28px;
+				background: url(arror2.jpg) no-repeat left center;
+				background-size: 20px 20px;
+			}
+
+			#news ul li a {
+				font-size: 13px;
+				color: #333;
+				text-decoration: none;
+			}
+
+			#news ul li a:hover {
+				color: #c00;
+				text-decoration: underline;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="news">
+			<h2>苏轼诗词精选<span><a href="#">更多>></a></span></h2>
+			<ul>
+				<li><a href="#">水调歌头·明月几时有</a></li>
+				<li><a href="#">念奴娇·赤壁怀古</a></li>
+				<li><a href="#">定风波·莫听穿林打叶声</a></li>
+				<li><a href="#">江城子·密州出猎</a></li>
+				<li><a href="#">赤壁赋</a></li>
+			</ul>
+		</div>
+	</body>
+</html>

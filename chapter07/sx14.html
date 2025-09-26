@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>元素的定位</title>
+		<style type="text/css">
+			body {
+				/* 重置浏览器的默认样式 */
+				padding: 0;
+				margin: 0;
+				border: 0;
+			}
+
+			#box {
+				width: 350px;
+				height: 350px;
+				background-color: #ccc;
+			}
+
+			#box_1,
+			#box_2,
+			#box_3 {
+				width: 100px;
+				height: 100px;
+				background-color: #0f0;
+				border: 1px solid #333;
+			}
+
+			#box_2 {
+				position: relative;
+				left: 120px;
+				top: 20px;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="box">
+			<div id="box_1">A盒子</div>
+			<div id="box_2">B盒子</div>
+			<div id="box_3">C盒子</div>
+		</div>
+	</body>
+</html>

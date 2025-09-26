@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<title>用户信息注册</title>
+		<style type="text/css">
+			body {
+				/* 全局控制 */
+				font-size: 12px;
+				font-family: "宋体";
+				color: #515151;
+			}
+
+			body,
+			h2,
+			form,
+			table {
+				/* 重置浏览器的默认样式 */
+				padding: 0;
+				margin: 0;
+				border: 0;
+			}
+
+			#box {
+				/* 控制最外层的大盒子 */
+				width: 660px;
+				height: 600px;
+				border: 1px solid #ccc;
+				padding: 20px;
+				margin: 50px auto 0;
+			}
+
+			.header {
+				/* 控制标题 */
+				text-align: center;
+				font-size: 22px;
+				color: #0b0b0b;
+				padding-bottom: 30px;
+			}
+
+			td.left {
+				width: 78px;
+				text-align: right;
+				padding-right: 8px;
+			}
+
+			.red {
+				color: #f00;
+			}
+
+			.txt01,
+			.txt02 {
+				width: 264px;
+				height: 12px;
+				border: 1px solid #ccc;
+				padding: 3px 3px 3px 26px;
+				font-size: 12px;
+				color: #949494;
+			}
+
+			.txt03 {
+				width: 122px;
+				height: 12px;
+				padding: 3px 3px 3px 26px;
+				font-size: 12px;
+			}
+
+			.course {
+				width: 184px;
+			}
+
+			.message {
+				width: 432px;
+				height: 164px;
+				font-size: 12px;
+				color: #949494;
+				padding: 3px;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="box">
+			<h2 class="header">用户信息注册</h2>
+			<from action="#" method="post">
+				<table class="content">
+					<tr>
+						<td class="left">姓名<span class="red">*</span></td>
+						<td><input type="text" value="" class="txt01" /></td>
+					</tr>
+					<tr>
+						<td class="left">手机<span class="red">*</span></td>
+						<td><input type="text" value="" class="txt02" /></td>
+					</tr>
+					<tr>
+						<td class="left">性别<span class="red">*</span></td>
+						<td>
+							<label for="boy"><input type="radio" name="sex" id="boy" />男</label>
+							<label for="girl"><input type="radio" name="sex" id="girl" />女</label>
+						</td>
+					</tr>
+					<tr>
+						<td class="left">邮箱<span class="red">*</span></td>
+						<td><input type="email" value="" value="txt03" /></td>
+					</tr>
+					<tr>
+						<td class="left">职业<span class="red">*</span></td>
+						<td>
+							<select class="course">
+								<option>教师</option>
+								<option selected="selected">公司员工</option>
+								<option>工程师</option>
+								<option>自由职业者</option>
+							</select>
+						</td>
+					</tr>
+					<tr>
+						<td class="left">爱好</td>
+						<td>
+							<label for="music"><input type="checkbox" id="music" />音乐</label>
+							<label for="internet"><input type="checkbox" id="internet" />上网</label>
+							<label for="football"><input type="checkbox" id="football" />踢足球</label>
+							<label for="xiaqi"><input type="checkbox" id="xiaqi" />下棋</label>
+						</td>
+					</tr>
+					<tr>
+						<td class="left">个人简历</td>
+						<td><textarea cols="50" rows="5" class="message">请输入您的简历</textarea></td>
+					</tr>
+					<tr>
+						<td>&nbsp;</td>
+						<td><input type="submit" value="提交" /><input type="reset" value="重置" /></td>
+					</tr>
+				</table>
+			</from>
+		</div>
+	</body>
+</html>
